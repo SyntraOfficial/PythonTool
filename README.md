@@ -30,4 +30,5 @@ PythonTools is a collection of small, practical utility scripts designed to help
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Blizzy/PythonTools.git
+   git clone https://github.com/Blizzy/PythonTools.git](https://github.com/SyntraOfficial/PythonTool.git
+
